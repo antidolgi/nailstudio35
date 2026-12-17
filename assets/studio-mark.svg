@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Nail Studio mark">
+ <circle cx="60" cy="60" r="55" fill="#f3e4e2"/>
+ <circle cx="60" cy="60" r="48" fill="none" stroke="#d7b87d" stroke-width="1.5"/>
+ <path d="M60 22c-11 0-19 9-19 21 0 17 19 39 19 39s19-22 19-39c0-12-8-21-19-21Z" fill="#e99db1"/>
+ <path d="M60 33c-6 0-10 5-10 11 0 9 10 21 10 21s10-12 10-21c0-6-4-11-10-11Z" fill="#fdf8f3"/>
+ <path d="M29 81c8-8 16-8 23 0m16 0c7-8 15-8 23 0" fill="none" stroke="#bd6d83" stroke-width="2" stroke-linecap="round"/>
+ <path d="M60 10v7m0 86v7M10 60h7m86 0h7" stroke="#d7b87d" stroke-width="2" stroke-linecap="round"/>
+</svg>
